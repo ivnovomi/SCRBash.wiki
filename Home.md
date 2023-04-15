@@ -5,12 +5,10 @@ Aquí dispondras de la documentación en cuanto al funcionamiento de cada Script
 Aquí te dejo el mismo listado de scripts con su link referente en la wiki
 
 ## Indice
-
-```bash
     ./SCRBash --
         ./Soluciones --
             ./Scripts_3 --
-                1. holamundo.sh -- Finalizado ✔️
+                1. [holamundo.sh](https://inovomiast-iesfuengirola1.github.io/SCRBash/scripts/script-view/?dir=scr3&script=helloworld.sh) -- Finalizado ✔️
                 2. atributos.sh -- Finalizado ✔️
                 3. suma.sh -- Finalizado ✔️
                 4. mayusculas.sh -- Finalizado ✔️
@@ -101,4 +99,3 @@ Aquí te dejo el mismo listado de scripts con su link referente en la wiki
                 1. main.sh -- Finalizado ✔️
         README
         LICENSE
-```
